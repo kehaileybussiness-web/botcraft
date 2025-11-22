@@ -1,0 +1,2 @@
+# botcraft
+discrod bot host
